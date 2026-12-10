@@ -1,2 +1,1 @@
-# void-architects
-Void Architects — Immersive 3D design laboratory for orbital habitat systems and zero-gravity spatial planning.
+# Void Architects\n\nImmersive 3D laboratory for designing orbital habitat systems.\n\nExplore modular rings, solar arrays, and zero-gravity architecture.\n\n**Tech:** Three.js · Procedural station · Bloom\n\nVadym Rogynskyi · 2026
